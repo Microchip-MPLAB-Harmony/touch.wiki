@@ -1,4 +1,4 @@
-# MPLAB® Harmony 3 USB Stack
+# MPLAB® Harmony 3 Touch Library
 
 MPLAB Harmony 3 is an extension of the MPLAB® ecosystem for creating
 embedded firmware solutions for Microchip 32-bit SAM and PIC microcontroller
